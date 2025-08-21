@@ -1,0 +1,5 @@
+{
+  "name": "SPASHOLZ",
+  "description": "A top-down space shooter game called SPASHOLZ, where the player battles alien invaders, featuring AI-generated mission briefings and game analysis using Google Gemini API.",
+  "requestFramePermissions": []
+}
